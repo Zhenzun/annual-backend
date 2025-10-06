@@ -1,0 +1,79 @@
+{
+  "assets": [
+    {
+      "id": 1,
+      "nama": "Laptop Dell XPS 12",
+      "kategori": "Elektronik",
+      "peminjam": {
+        "id": 102,
+        "nama": "Bambang Setiawan"
+      },
+      "status": "Dipinjamkan"
+    },
+    {
+      "id": 2,
+      "nama": "Mouse Logitech MX Master 3",
+      "kategori": "Elektronik",
+      "status": "Rusak",
+      "peminjam": null
+    },
+    {
+      "id": 1759720941275,
+      "nama": "Laptop",
+      "kategori": "Elektronik",
+      "status": "Perlu Perawatan",
+      "peminjam": null
+    },
+    {
+      "id": 1759721274407,
+      "nama": "Komputer",
+      "kategori": "Elektronik",
+      "peminjam": {
+        "id": 103,
+        "nama": "Diana Sari"
+      },
+      "status": "Dipinjamkan"
+    },
+    {
+      "id": 1759723610946,
+      "nama": "CPU",
+      "kategori": "Elektronik",
+      "status": "Tersedia",
+      "peminjam": null
+    }
+  ],
+  "karyawan": [
+    {
+      "id": 101,
+      "nama": "Citra Lestari",
+      "posisi": "UI/UX Designer",
+      "email": "citra.l@annual.com"
+    },
+    {
+      "id": 102,
+      "nama": "Bambang Setiawan",
+      "posisi": "Backend Developer",
+      "email": "bambang.s@annual.com"
+    },
+    {
+      "id": 103,
+      "nama": "Diana Sari",
+      "posisi": "Project Manager",
+      "email": "diana.s@annual.com"
+    },
+    {
+      "id": null,
+      "nama": "fkjewl",
+      "posisi": "jefoew",
+      "email": "aku@gmail.com"
+    }
+  ],
+  "users": [
+    {
+      "id": 1759726876904,
+      "name": "Tianzhi",
+      "email": "kaisartianzun@gmail.com",
+      "password": "$2b$10$LdCp3673dQhR2M0YTUkv3O8.ENP9GJdua9ZM24YyktnS1aaSTY88W"
+    }
+  ]
+}
